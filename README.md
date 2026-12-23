@@ -1,16 +1,22 @@
-## Hi there 👋
+# Yukiko Noda
 
-<!--
-**YukikoNoda/YukikoNoda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+フロントエンドエンジニア（実務 約4年半）
 
-Here are some ideas to get you started:
+研究機関・医療機関向けのデータベースや Web サービスを、10件以上の案件で開発してきました。
+要件の整理から設計・実装・テスト・運用保守まで担当しています。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## できること
+
+- **データの可視化**：D3.js でグラフ・ツリー・ヒートマップを開発
+- **表示速度の改善**：Lighthouse（デスクトップ）62点 → 100点
+- **お客様への提案**：図や画面イメージを使い、専門外の方にも分かりやすく説明
+- **AI を使った開発**：Claude Code・Codex・GitHub Copilot を使用。AI が書いたコードは自分でレビュー
+
+## 技術
+
+React / Vue / Svelte / TypeScript / D3.js
+
+## これから取り組みたいこと
+
+いろいろな人に分かりやすい UI/UX を作ることです。
+フロントエンドを軸に、API・バックエンドにも幅を広げていきます。
